@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="72" viewBox="0 0 220 72">
+  <path d="M23 1H206Q219 1 219 14V58Q219 71 206 71H23Q10 71 10 58V43L1 36L10 29V14Q10 1 23 1Z" fill="#fff5f9" stroke="#ffbfe0" stroke-width="2" stroke-linejoin="round"/>
+  <text transform="translate(10 0)" x="105" y="31" text-anchor="middle" fill="#cf005a" font-family="Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif" font-size="15" font-weight="700">
+    <tspan x="105">お気軽に</tspan><tspan x="90" dy="20">お問い合わせください</tspan>
+  </text>
+  <path d="M175 37Q176 44 181 45Q176 46 175 53Q174 46 169 45Q174 44 175 37Z" transform="translate(11 0)" fill="#db9800"/>
+  <path d="M186 33Q187 38 190 39Q187 40 186 45Q185 40 182 39Q185 38 186 33Z" transform="translate(10 0)" fill="#db9800"/>
+</svg>
